@@ -13,6 +13,7 @@ namespace LINQ_STORE
             bool MenuIsRunning = true;
             while (MenuIsRunning)
             {
+                Console.Clear();
                 Console.WriteLine("<<<<<<LINQ STORE>>>>>>");
                 Console.WriteLine();
                 Console.WriteLine("Please make a choice: 1-7");
@@ -32,30 +33,51 @@ namespace LINQ_STORE
                 switch (input)
                 {
                     case 1:
+                        Console.Clear();
                         GetInfo.GetAllElectronics();
+                        Pause();
                         break;
                     case 2:
+                        Console.Clear();
                         GetInfo.SupplierStockQuantity();
+                        Pause();
                         break;
                     case 3:
+                        Console.Clear();
                         GetInfo.CalculateTotalOrderValueFromPastMonth();
+                        Pause();
                         break;
                     case 4:
+                        Console.Clear();
                         GetInfo.BestSellers();
+                        Pause();
                         break;
                     case 5:
+                        Console.Clear();
                         GetInfo.ListAllCategoriesAndProducts();
+                        Pause();
                         break;
                     case 6:
+                        Console.Clear();
                         GetInfo.OrdersWithCustomerInfoAboveAmount();
+                        Pause();
                         break;
                     case 7:
+                        Console.Clear();
                         MenuIsRunning = false;
+                        Pause();
                         break;
                 }
 
+
             }
 
+        }
+
+        internal static void Pause()
+        {
+            Console.WriteLine("\nPress ENTER to continue...");
+            Console.ReadLine();
         }
     }
 }
